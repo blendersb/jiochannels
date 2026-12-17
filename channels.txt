@@ -1361,15 +1361,14 @@
     "keyId": "9d2bfb4c9aa45ac488bd92ec0e351217",
     "key": "c980b395f0be528c4233417ef6305274",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMAX.png",
-    "multikey1": {
+    "multikey": {
       "f993a5ce06aa500bae37bdc06ce7c377": "a3bfed1600ac7496f0c70c6913c3819a",
       "324d3f6dd8be59669afac0762a00beb7": "b0b285a8f02fbec0a6f78c160c458a47"
     },
-    "multikey": {
+    "language": "Hindi",
+    "multikey1": {
       "9d2bfb4c9aa45ac488bd92ec0e351217": "c980b395f0be528c4233417ef6305274"
     }
-    "language": "Hindi",
-    
   },
   {
     "name": "MN+ HD",
