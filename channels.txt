@@ -3194,10 +3194,14 @@
     "keyId": "da69984ca32f57e79e0243133acd5d1d",
     "key": "32805a05ece9448890ffea63ddf26d20",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Aakaash_bangla.png",
-    "multikey": {
+    "multikey1": {
       "da69984ca32f57e79e0243133acd5d1d": "32805a05ece9448890ffea63ddf26d20"
     },
-    "language": "Bengali"
+    "multikey": {
+            "7b9b46cbe7735774974c20ba5be61c3f":"30b83b45b7bac71483546bc1ebd0d768","f5ccfaa0295953268b0171e340a1227d":"7aacef96c959f8ac1761b18a3292baba"
+  
+    },
+  "language": "Bengali"
   },
   {
     "name": "DD Malayalam",
