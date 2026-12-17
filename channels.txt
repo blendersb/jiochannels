@@ -645,6 +645,24 @@
     }
   },
   {
+    "name": "Star Jalsha",
+    "id": "1126",
+    "category": "Entertainment",
+    "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Jalsha_MOB/WDVLive/index.mpd",
+    "keyId": "4b35e987730e55528cf07a0ef12b10e1",
+    "key": "3fcc6d95fc399ff2814024d337cfa116",
+    "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Jalsha_HD.png",
+    "multikey": {
+      "700145501954531ba3b23c4607838cf0":"67ecfefc32948fdcaf8f36888420ea46",
+      "c9fe6e71482553d7997874b053742653":"ce21cc6df8d38206cfce9e86e7e85d10"
+            
+    },
+    "language": "Bengali",
+    "multikey1": {
+      "4b35e987730e55528cf07a0ef12b10e1": "3fcc6d95fc399ff2814024d337cfa116"
+    }
+  },
+  {
     "name": "Star Pravah HD",
     "id": "336",
     "category": "Entertainment",
@@ -12083,7 +12101,8 @@
     "id": "1977",
     "category": "Entertainment",
     "language": "Bengali",
-    "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBanglaHD_MOB/WDVLive/index.mpd",
+    "url1": "https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBanglaHD_MOB/WDVLive/index.mpd",
+    "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBanglaHD_BTS/WDVLive/index.mpd",
     "keyId1": "91159e05d6c45bcc9586a6358fa2fbf9",
     "key1": "23445ad11eb79efae433df70608e3b87",
     "keyId": "7966a083736c5ff6b449767da10897bc",
