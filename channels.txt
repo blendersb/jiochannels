@@ -8,9 +8,13 @@
     "key": "b2797ce5e403ee22d8e36c6d5f2b6630",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/CNBCTV18Prime.png",
     "multikey": {
-      "eb19113c11ce5cfb80c89696765a0187": "b2797ce5e403ee22d8e36c6d5f2b6630"
+      "830f3f2eb06753a49f499625a4b5fd5a": "5eee9df2b683b91538a5d8d91461e433",
+      "8b311794ee3b57618e85dc836b8aacb5": "8760c3a95a34b6d96dcdd646c8dae0d9"
     },
-    "language": "English"
+    "language": "English",
+    "multikey1": {
+      "eb19113c11ce5cfb80c89696765a0187": "b2797ce5e403ee22d8e36c6d5f2b6630"
+    }
   },
   {
     "name": "Colors HD",
@@ -210,9 +214,13 @@
     "key": "5543d80c89009902be168fcde8b561b2",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ABP_News_India.png",
     "multikey": {
-      "8b8532e659a15d4ebfdb9675267140dd": "5543d80c89009902be168fcde8b561b2"
+      "ee21d86a6c335fb78755fb7d7bb9caa5": "16e7b1db7207b8224ec81a6d6e077e56",
+      "60da9e1068245b53a7aa02b92a291b7d": "1004d78fe4a6f4b517b8001f056c6a77"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "8b8532e659a15d4ebfdb9675267140dd": "5543d80c89009902be168fcde8b561b2"
+    }
   },
   {
     "name": "Asianet News",
@@ -266,9 +274,13 @@
     "key": "25b08b1c7a004e43ef92c239f93e6613",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AndPicturesHD.png",
     "multikey": {
-      "09187bccb7ec59428352a31b4b321ce0": "25b08b1c7a004e43ef92c239f93e6613"
+      "c81848c0757c5b468f46e19acabd9e8d": "31ffc84e75ecd120a161d4b96b997075",
+      "c6ee62a2b6485eefa951aa40fd36c9a5": "56222bbfc47fba1b39ae7245103f32df"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "09187bccb7ec59428352a31b4b321ce0": "25b08b1c7a004e43ef92c239f93e6613"
+    }
   },
   {
     "name": "CNBC Awaaz",
@@ -496,9 +508,13 @@
     "key": "e7ff670f95103a87bdb0ede3689f257b",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_24x7.png",
     "multikey": {
-      "9b5f31aacf4f57758fb654a54b5aafec": "e7ff670f95103a87bdb0ede3689f257b"
+      "51d468a4ebdc54b7991446c262ba5691": "ebd8b7f7ad5a71e0e741f972111dac45",
+      "a67c56d6de8b5b6ab5a67f80f29b2e46": "47baaa39b08aec45e3e21d6d360a3093"
     },
-    "language": "English"
+    "language": "English",
+    "multikey1": {
+      "9b5f31aacf4f57758fb654a54b5aafec": "e7ff670f95103a87bdb0ede3689f257b"
+    }
   },
   {
     "name": "NDTV India",
@@ -603,9 +619,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png",
     "multikey": {
-      "null": "null"
+      "59e36d8b06075068a35bc3aec7dfb6cd": "657f87bd2816b96bae1b3f0ae60c4049",
+      "bcf05cebf2fa54d88c616ec4e0ee9f3f": "4d472e18de3e253e42cd38d28fc4bb18"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "Star Jalsha HD",
@@ -667,9 +687,13 @@
     "key": "ab485023ecc56687ad10862c6006d0da",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Suvarna_HD.png",
     "multikey": {
-      "06e62512072d5c2e97011b257bb07a53": "ab485023ecc56687ad10862c6006d0da"
+      "709f67c49c6a5e83bae21a060fc48677": "9460b6909a93ab03f4a9e4e8900545d1",
+      "2980da66a65857bdb73b22ae52e3ac1e": "9795fd62ab1adf9b92f420566d333c49"
     },
-    "language": "Kannada"
+    "language": "Kannada",
+    "multikey1": {
+      "06e62512072d5c2e97011b257bb07a53": "ab485023ecc56687ad10862c6006d0da"
+    }
   },
   {
     "name": "Times NOW",
@@ -958,9 +982,13 @@
     "key": "468a0b8d3d5d42d8a5c41bb875390a74",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmolCinema.png",
     "multikey": {
-      "812411cba8bc42c79eb2b19cd78ad3f3": "468a0b8d3d5d42d8a5c41bb875390a74"
+      "bef4b68dfe0f58d492105d3428535dc5": "ba95b4148afc070e476ac1ff698c1b30",
+      "0cae846919dc51b9ab7e2587f0afda72": "be14da8fe61f47f6e64f787de79de055"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "812411cba8bc42c79eb2b19cd78ad3f3": "468a0b8d3d5d42d8a5c41bb875390a74"
+    }
   },
   {
     "name": "J Movies",
@@ -1263,9 +1291,13 @@
     "key": "641c40230a95cb76d1949125f9552fda",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AndTVHD.png",
     "multikey": {
-      "88295124db295a6b9f5027dc6049e294": "641c40230a95cb76d1949125f9552fda"
+      "99329cdf59445c639e02a023358d393d": "abaebf03917feda7fe303599576ecafb",
+      "a1952f94de2e58acb75c5e7ad577938c": "6de356d5dfeea0b4c412dd00c9ff22ec"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "88295124db295a6b9f5027dc6049e294": "641c40230a95cb76d1949125f9552fda"
+    }
   },
   {
     "name": "Anmol TV",
@@ -1720,9 +1752,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/India_News_UP.png",
     "multikey": {
-      "null": "null"
+      "6618fd5943475f09b5755bc529488b9b": "a8e59c54d867d3b4473f8fa893a05fb5",
+      "22baecdd6a2c59a8a63b915487b6be46": "43cb81fce42c5a55ce1ceb798bb4a488"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "India News Rajasthan",
@@ -1801,9 +1837,13 @@
     "key": "3b1edd11965a185e71306248fc2ee366",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sudarshan.png",
     "multikey": {
-      "bd3fd95251d05cd1a49ec1fa8db78aa2": "3b1edd11965a185e71306248fc2ee366"
+      "7d49167cff8e52d7a45e27d1b0f7909f": "e9878e3baa5e701f123048f32c6674b2",
+      "53f72c6a0e515a3e8e10e87c95390b06": "a98565ee4c79ae73dcef2a79bffc7125"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "bd3fd95251d05cd1a49ec1fa8db78aa2": "3b1edd11965a185e71306248fc2ee366"
+    }
   },
   {
     "name": "Sadhna News Plus",
@@ -1848,9 +1888,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Loksabha_TV.png",
     "multikey": {
-      "null": "null"
+      "b9ea322171725b0ba663e40915d218d4": "e5d2902cbea552a996206e54cb8d9bd7",
+      "f4ccf0337e90595e8cf6a35c45a442dd": "4a7720e72af9261aa78668a61224a918"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "Investigation Discovery Hindi",
@@ -1861,9 +1905,13 @@
     "key": "76e1fc47cd666d195437df8662a977db",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/IDHindi.png",
     "multikey": {
-      "9aef395dfa3c501f9bacf0ccf76ef6da": "76e1fc47cd666d195437df8662a977db"
+      "efe15efbb3205850ba855298afe8eac8": "b97436c8902abdf12a25e79160d0a9a4",
+      "866cd2c0355953e8a07c53a7f80733d6": "dfefe0012d7306129b98ab6bb42431c2"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "9aef395dfa3c501f9bacf0ccf76ef6da": "76e1fc47cd666d195437df8662a977db"
+    }
   },
   {
     "name": "DD India",
@@ -1891,9 +1939,13 @@
     "key": "16ff6333d696e2844223fa93677137d1",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News18MPCG.png",
     "multikey": {
-      "55979d37098a59b89d11dca4243cd68a": "16ff6333d696e2844223fa93677137d1"
+      "f807fd0d3ba457cdb2cfbb5ee49ed9c4": "892c7a1b1a8ac45fa4e6adc2bc32505d",
+      "42ffc345c8cf53f6abe519be019f5931": "d24902aa09f55d87ccf7a1bbd0a8d2a0"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "55979d37098a59b89d11dca4243cd68a": "16ff6333d696e2844223fa93677137d1"
+    }
   },
   {
     "name": "News18 UP Uttarakhand",
@@ -1904,9 +1956,13 @@
     "key": "048babae7dd9e4d4256aabb052e6a1c0",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News18UPUttarakhand.png",
     "multikey": {
-      "2381d8fb22135c8d84800e6416fe171f": "048babae7dd9e4d4256aabb052e6a1c0"
+      "aba226a0415651d08bc34232f11ec20d": "b852370f209e2e50fbdacb4e272fadee",
+      "8dead6d8db1c5672856b129abf240a2b": "979a439ce2d65410f382258b56dc2262"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "2381d8fb22135c8d84800e6416fe171f": "048babae7dd9e4d4256aabb052e6a1c0"
+    }
   },
   {
     "name": "News18 Rajasthan",
@@ -1968,9 +2024,13 @@
     "key": "450dafd4dfa4e35afadaeb4b229fc108",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_Rajasthan_Jaipur.png",
     "multikey": {
-      "b9d582dc9cf558ab91536ddef494e5f9": "450dafd4dfa4e35afadaeb4b229fc108"
+      "34069f8e1aa65e4c81338d7d624b14e3": "8bf78b2cb21dd9ae90b60f8c91742507",
+      "69903bf5a2e75f94bd37c503f62bc941": "12180fd770398d48f2b834f2f0c5306a"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "b9d582dc9cf558ab91536ddef494e5f9": "450dafd4dfa4e35afadaeb4b229fc108"
+    }
   },
   {
     "name": "DD Bihar",
@@ -2058,9 +2118,13 @@
     "key": "7a82110ea07a874a019c1402ac0d5339",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Junior.png",
     "multikey": {
-      "05cfc30814e85bf583d62ca83b816d56": "7a82110ea07a874a019c1402ac0d5339"
+      "9052754b76ff5a10be6aae082416df69": "8ad58dea847e5b1879b9c3624f38f957",
+      "807427045c7a5043bc02afd5ab71fe41": "95df5fbf319cd376b9ead1f58517576d"
     },
-    "language": "English"
+    "language": "English",
+    "multikey1": {
+      "05cfc30814e85bf583d62ca83b816d56": "7a82110ea07a874a019c1402ac0d5339"
+    }
   },
   {
     "name": "Nick Hindi",
@@ -2071,9 +2135,13 @@
     "key": "c33d877834cab56aefcee23b05430b2e",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Hindi.png",
     "multikey": {
-      "c2adcfad63a35590b854ad5f2a0196da": "c33d877834cab56aefcee23b05430b2e"
+      "d7abec46647d5b1e947a7d670aa7ab0b": "8ceb504c32460315a37fa08e2030b7a7",
+      "74017d4d57325343bfbaf927b6ec1c14": "ed7fd031785de33bf65cf398ab2de051"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "c2adcfad63a35590b854ad5f2a0196da": "c33d877834cab56aefcee23b05430b2e"
+    }
   },
   {
     "name": "Nick Tamil",
@@ -2123,9 +2191,13 @@
     "key": "9d1bddb7d66d4a73801abde7bc460a89",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryKidsHin.png",
     "multikey": {
-      "001a44205b2158be9db4bca1636ae5ac": "9d1bddb7d66d4a73801abde7bc460a89"
+      "e3b6411eef575abc8212d2d489b2d8cf": "8513097816028b71d671ca26dc61e243",
+      "9d936691fdeb5e5cb5e5f85fefa01757": "5619b314142c9b42e5d21de5cd486897"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "001a44205b2158be9db4bca1636ae5ac": "9d1bddb7d66d4a73801abde7bc460a89"
+    }
   },
   {
     "name": "Chintu TV",
@@ -2204,9 +2276,13 @@
     "key": "baca6aa9494ed43cf02975eda742eeab",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Pogo_Hindi.png",
     "multikey": {
-      "d19984624fc15209b3cb5cf3bf99232f": "baca6aa9494ed43cf02975eda742eeab"
+      "7767859843625fc79a5220db1bb7224f": "0f4f6c2c9a4c472ac83d84038a352ff2",
+      "bbddeabdd7775d4990ffd45e8fb1233f": "6de1b1a97b8d816252e69e8b723d26ed"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "d19984624fc15209b3cb5cf3bf99232f": "baca6aa9494ed43cf02975eda742eeab"
+    }
   },
   {
     "name": "GOOD TiMES",
@@ -2217,9 +2293,13 @@
     "key": "ced94c8516a1983cd2550f42a064f624",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_Good_Times.png",
     "multikey": {
-      "9e19a0d2ae5e5123b03fd29fcb7e6e16": "ced94c8516a1983cd2550f42a064f624"
+      "89b573508e9f538d8b6f5a990f5725f2": "498ebd48d476c1a244afa428e2f86143",
+      "74e79d2876f652c4b57842311d5fbe0b": "30174ad0b1ddaeb3aa4304231840b158"
     },
-    "language": "English"
+    "language": "English",
+    "multikey1": {
+      "9e19a0d2ae5e5123b03fd29fcb7e6e16": "ced94c8516a1983cd2550f42a064f624"
+    }
   },
   {
     "name": "Food Food",
@@ -2247,9 +2327,13 @@
     "key": "a1862a47f6db0af137d0c69b3cb422bb",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Travel_XP.png",
     "multikey": {
-      "39aa887ebbc35db6bd10217aba5e016b": "a1862a47f6db0af137d0c69b3cb422bb"
+      "c0270543358b5238816359df6c7d2907": "6da0259c9cdf4916bed003e1b30a92ae",
+      "835037f9e2065f40be9a4eafcbea4ed7": "1f304d141f3695fa06cae57a44788bf9"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "39aa887ebbc35db6bd10217aba5e016b": "a1862a47f6db0af137d0c69b3cb422bb"
+    }
   },
   {
     "name": "Kaumudy TV",
@@ -2260,9 +2344,13 @@
     "key": "cb302b5c4c15bfc3b4571859865a813b",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kaumudy_TV.png",
     "multikey": {
-      "11b2468a2aaf5b6cab8aed101783e444": "cb302b5c4c15bfc3b4571859865a813b"
+      "9c306e9ce6995d5ca9a35886298c3e06": "a5ad8d23f1acabc30ee5f2d52f245835",
+      "7f5150e9b16f5b0a9369a18442f610d3": "21e697249123409e4c54dece2095ad48"
     },
-    "language": "Malayalam"
+    "language": "Malayalam",
+    "multikey1": {
+      "11b2468a2aaf5b6cab8aed101783e444": "cb302b5c4c15bfc3b4571859865a813b"
+    }
   },
   {
     "name": "Animal Planet Hindi",
@@ -2273,9 +2361,13 @@
     "key": "fb8bd1208c9055648d83ed963764c783",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetHin.png",
     "multikey": {
-      "36a58e03204353d8a081ca60edce2fff": "fb8bd1208c9055648d83ed963764c783"
+      "a6daa1ccd786568c956c1d78f8578e2d": "bd4a3a2db40ced2a150e080d9af87b3e",
+      "b5ea701cc4255eabbfd3e09bbaa48079": "c54ca54973a3fa7170b513e961e732db"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "36a58e03204353d8a081ca60edce2fff": "fb8bd1208c9055648d83ed963764c783"
+    }
   },
   {
     "name": "Animal Planet English",
@@ -2329,9 +2421,13 @@
     "key": "c5be8d5c21caee8ec290d4ac6a558b22",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/TLCHindi.png",
     "multikey": {
-      "e50aa8136d3f58bc97b00d2cc9e6517e": "c5be8d5c21caee8ec290d4ac6a558b22"
+      "4fc103be7d055093945540308a7c6ad5": "71d9a4d510b4239dd766ee126b2e7afd",
+      "1418bc97ca965cff80154a51938a22c1": "2de51d6bfe340457f6d63353de9a090a"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "e50aa8136d3f58bc97b00d2cc9e6517e": "c5be8d5c21caee8ec290d4ac6a558b22"
+    }
   },
   {
     "name": "Zee UP UK",
@@ -2342,9 +2438,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Living_Foodz.png",
     "multikey": {
-      "null": "null"
+      "d6f6895bf6cd55d8bfc498067c1da409": "8d492142f57895237eae6302ec61cdda",
+      "0e1d4c3555005de1a3de0acb0730d179": "5dc06945e24e12a668e4567ac7fb001f"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "Discovery Bengali",
@@ -2381,9 +2481,13 @@
     "key": "26d646a63b8b006dd1317ce69e2132e6",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Channel_Hindi.png",
     "multikey": {
-      "a77c9893335a5c7da2b32343d0dfff50": "26d646a63b8b006dd1317ce69e2132e6"
+      "3bb034a8126556af96d57e4a2fd32fe3": "6f8abf183650530b80305cb06c359237",
+      "a553c087a1405bf99adfc1aaa5680fe2": "bfc1edd75b08a8f427608d9a014a18b4"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "a77c9893335a5c7da2b32343d0dfff50": "26d646a63b8b006dd1317ce69e2132e6"
+    }
   },
   {
     "name": "Discovery Telugu",
@@ -2548,9 +2652,13 @@
     "key": "b6540321bb80bb7790f69ca25a469d41",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sadhna.png",
     "multikey": {
-      "b84437e9f0e756d9b7f43bc85740127d": "b6540321bb80bb7790f69ca25a469d41"
+      "185bd88dae965ef8920af834768de51d": "2546ebb93c38b0977f73256616a3345b",
+      "b18a727404905305a85e86b193684265": "c7711efe7b270b5bbcf03f5da25fe5ea"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "b84437e9f0e756d9b7f43bc85740127d": "b6540321bb80bb7790f69ca25a469d41"
+    }
   },
   {
     "name": "Aastha Bhajan",
@@ -2595,9 +2703,13 @@
     "key": "02a41c5ca2f1646fb9253ed1124c6757",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Jinvani_TV.png",
     "multikey": {
-      "ccc6986b0b79525888d52baf1c5c5ad7": "02a41c5ca2f1646fb9253ed1124c6757"
+      "02ba06c381e4532f885fb97ced0db629": "1e4f944db4d4d0d8e737eec396da373b",
+      "7b4cc79b5a3059d6a01f026cc82373bd": "4e668859a5f309f325cab252ace8c5b5"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "ccc6986b0b79525888d52baf1c5c5ad7": "02a41c5ca2f1646fb9253ed1124c6757"
+    }
   },
   {
     "name": "Satsang TV",
@@ -2727,9 +2839,13 @@
     "key": "792cbbbe6f0fb5aa2b3ce386985dbb13",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Shalom.png",
     "multikey": {
-      "74dcc8ceb90d5bd1ae9ce05922e1fdc6": "792cbbbe6f0fb5aa2b3ce386985dbb13"
+      "6946ab73fb95526aaba5550f7ec4b61e": "70ba03da65ab7860830caa8956a40554",
+      "851b63959cfb59e2943aec3dab240a28": "d0ba3af19d772558d22ea0e3c21ef02d"
     },
-    "language": "Malayalam"
+    "language": "Malayalam",
+    "multikey1": {
+      "74dcc8ceb90d5bd1ae9ce05922e1fdc6": "792cbbbe6f0fb5aa2b3ce386985dbb13"
+    }
   },
   {
     "name": "Subhavartha TV",
@@ -2740,9 +2856,13 @@
     "key": "c3d2d6236fcff45c8f4799b1ccad47e7",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Subhavartha_TV.png",
     "multikey": {
-      "dd6016b52d4c563a99818f7919d5051a": "c3d2d6236fcff45c8f4799b1ccad47e7"
+      "bfb7fb18dca55e8cb0588cf0f07fdb97": "f7e8af3eeb84caedf5c30f5e6dc3cb21",
+      "dd7ae44ca9b55d388555e3436d71a131": "bdb36a80796fa81c9215939f79863400"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "dd6016b52d4c563a99818f7919d5051a": "c3d2d6236fcff45c8f4799b1ccad47e7"
+    }
   },
   {
     "name": "Shubhsandesh TV",
@@ -2855,9 +2975,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Tv_9_Gujarat.png",
     "multikey": {
-      "null": "null"
+      "9ddc419b136f5cf991b82bafead6274f": "f9af1f8f7788048176670208a67ba958",
+      "208e990662e75850b6f048ac5f9c8f73": "ff61cd8c3394f88df6bb03d958caebe2"
     },
-    "language": "Gujarati"
+    "language": "Gujarati",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "TV9 Maharashtra",
@@ -2868,9 +2992,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Maharashtra.png",
     "multikey": {
-      "null": "null"
+      "163ca0c262b058c59bcd6037d33ad245": "e6f4cb1e9edb017654d78802384f8e18",
+      "af13f8c300d05c0a950afd3ebf5b1910": "5fcb8b1b5b18931395b5a5366eb5bb18"
     },
-    "language": "Marathi"
+    "language": "Marathi",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "TV9 Telugu News",
@@ -2881,9 +3009,13 @@
     "key": "bb4f477e75150db68b7184669687de7d",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Telugu_News.png",
     "multikey": {
-      "526b422853c0528ba3ffc22f2705af27": "bb4f477e75150db68b7184669687de7d"
+      "7eefd0d514ab5598ac0384da18733c97": "7adc7475c35b9ddbca5e84f4f36ce8dc",
+      "fc1dfda5c55c52a2add9716daff55162": "b3e0ea57ee92b888a89b973ed9c8f820"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "526b422853c0528ba3ffc22f2705af27": "bb4f477e75150db68b7184669687de7d"
+    }
   },
   {
     "name": "TV9 Karnataka",
@@ -2894,9 +3026,13 @@
     "key": "0dd7d21ffcb54ac89a493b6701915d13",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Karnataka.png",
     "multikey": {
-      "120b4bd8567959ffa4af18bb52cf26a4": "0dd7d21ffcb54ac89a493b6701915d13"
+      "be74367ccc4059cfae174dca11851cd0": "76e9cf25fdad88283d96a5ce0feb6cac",
+      "28b7dcf4947b5e7c9818d6cd1b41d269": "f484d2fadabfcd6fe62539f6aa27f25b"
     },
-    "language": "Kannada"
+    "language": "Kannada",
+    "multikey1": {
+      "120b4bd8567959ffa4af18bb52cf26a4": "0dd7d21ffcb54ac89a493b6701915d13"
+    }
   },
   {
     "name": "News18 Gujarati",
@@ -2982,9 +3118,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Suvarna_News.png",
     "multikey": {
-      "null": "null"
+      "b169afad0ab358be9f5749de85be8e4b": "1702f4ca97727e1ca3b43ce6b015e61c",
+      "b05f6acb190e536c9b30e0ffcc5312a0": "50120681f8282c4a378fc24e0c9b7425"
     },
-    "language": "Kannada"
+    "language": "Kannada",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "News18 Assam NE",
@@ -2995,9 +3135,13 @@
     "key": "26661ad569d25153f4091bf3ca23d211",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News18AssamNE.png",
     "multikey": {
-      "24b928ee58a15c0282f8c394758f1f58": "26661ad569d25153f4091bf3ca23d211"
+      "e632d5d0824c52ecb5ef95110f111f54": "af08ae80fa76f17d06e51cc70ea9fc03",
+      "41153ece648556308383432c57e9cf30": "200674b4f43d4a8fb747786882bfd550"
     },
-    "language": "Assamese"
+    "language": "Assamese",
+    "multikey1": {
+      "24b928ee58a15c0282f8c394758f1f58": "26661ad569d25153f4091bf3ca23d211"
+    }
   },
   {
     "name": "Zee Tamil",
@@ -3182,9 +3326,13 @@
     "key": "b60b66712210be88f0f0a8e86506573c",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/VTV_Gujarati.png",
     "multikey": {
-      "75990d8a95d152a19b02aae7b726fb65": "b60b66712210be88f0f0a8e86506573c"
+      "95c9073e7efb5e7bb891ee54897906d4": "313418fa40f162a5c47948b3c889a04a",
+      "feda34bfc262560d94bd33d3ec4230e2": "50073fa76067b711a56a0b89e794dd46"
     },
-    "language": "Gujarati"
+    "language": "Gujarati",
+    "multikey1": {
+      "75990d8a95d152a19b02aae7b726fb65": "b60b66712210be88f0f0a8e86506573c"
+    }
   },
   {
     "name": "GS TV",
@@ -3212,9 +3360,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/NTV.png",
     "multikey": {
-      "null": "null"
+      "14e25c5fb8175bcd83faa8b3257b8034": "7f1b1cfd5efc0a8c0c0ce8a8a675080c",
+      "d885c686622a596396bcebecf1d003e3": "03d428eae735c46af8cda2f6a706941e"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "Pratidin Time",
@@ -3327,9 +3479,13 @@
     "key": "f4351047954c4c4cb660493a297c5505",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Punjabi_HP_Haryana.png",
     "multikey": {
-      "7166752825a85898bed98433331ad7c4": "f4351047954c4c4cb660493a297c5505"
+      "813e4508ad4d5b90bb9936d7824e58d9": "e91a712be656208c0fd4289db873aebd",
+      "fc733bcc54405c64a5fc5e1c26d2fac0": "c7f4d98dc648dede524d5f8e4713837f"
     },
-    "language": "Punjabi"
+    "language": "Punjabi",
+    "multikey1": {
+      "7166752825a85898bed98433331ad7c4": "f4351047954c4c4cb660493a297c5505"
+    }
   },
   {
     "name": "News18 Punjab Haryana",
@@ -3340,9 +3496,13 @@
     "key": "1cca42b25f3e038fc14698d05fdeb4fe",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News18PunjabHaryana.png",
     "multikey": {
-      "77d8161b312b5c51b65f87d40944fddb": "1cca42b25f3e038fc14698d05fdeb4fe"
+      "0914ec10e9f457adbde4aa709d14f26a": "3272ff1adc5f3e776f5e73c9e9cae8ad",
+      "0d2110aa23be53bbb3fa6a9cff0ebb73": "bad8ec3abcc8c04de6ae9f5d13c48d8d"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "77d8161b312b5c51b65f87d40944fddb": "1cca42b25f3e038fc14698d05fdeb4fe"
+    }
   },
   {
     "name": "News 9",
@@ -3387,9 +3547,13 @@
     "key": "74ca4352a37d652c618d4771f6cb16b7",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_News_MP_Chattisgarh.png",
     "multikey": {
-      "4e88fa78a10b5aaf889a77194e92f95d": "74ca4352a37d652c618d4771f6cb16b7"
+      "f128abaa7fb854cd907a44b3d234554e": "6850eb2d787a4823228bb8821f996272",
+      "e50c894839835a109fe25626fd879504": "a037bc593795304bc2735a4a338e41bf"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "4e88fa78a10b5aaf889a77194e92f95d": "74ca4352a37d652c618d4771f6cb16b7"
+    }
   },
   {
     "name": "Zee Rajasthan",
@@ -3400,9 +3564,13 @@
     "key": "576e7aece30f1840937fa93a02cd0a1f",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Rajasthan.png",
     "multikey": {
-      "8f93e68cfa7e533082c24ae11049b7e1": "576e7aece30f1840937fa93a02cd0a1f"
+      "6751f0029871535ea65236fcbfe009f5": "3521e25903c1f5694cd050ea7afecbf1",
+      "ca602278a679545da7d9f52ab51ee7bf": "d0a1ea18e8dbf1492d47398c1f25154a"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "8f93e68cfa7e533082c24ae11049b7e1": "576e7aece30f1840937fa93a02cd0a1f"
+    }
   },
   {
     "name": "Zee Bihar Jharkhand",
@@ -3480,9 +3648,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ABN_Andhra_Jyothi.png",
     "multikey": {
-      "null": "null"
+      "0a76767da39d59aab10c0b497d6842ef": "7652a2ece7a852048820628b5c400c5e",
+      "48f973382e45501ba3903dcf64cd6d15": "b5057c60233fc34f0e3d597b467035f0"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "T News",
@@ -3629,9 +3801,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Puthiya_Thalimurai.png",
     "multikey": {
-      "null": "null"
+      "0dec33e29b1a5311acd0a9d3323e69d8": "5d0294b262617ed60cd27306e6393d80",
+      "6af21443a0dd568f9bdca1938ff2d77f": "004a2a64bd855e08401387388ee0c0d6"
     },
-    "language": "Tamil"
+    "language": "Tamil",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "Sun Udaya Movies",
@@ -3814,9 +3990,13 @@
     "key": "dc651139e571d8fef4cfb58904afe7b6",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News18JKLH.png",
     "multikey": {
-      "2f4318ed9b78535b8822c440f370699f": "dc651139e571d8fef4cfb58904afe7b6"
+      "cd132801183c50ae96882d90cecde57b": "d3c6ce307a6ce49fd3f37bb1cf92a97b",
+      "6c372dbdee755b61a5b218a711f9146b": "782fcd9c30d8c7af3a08e261693c95f8"
     },
-    "language": "Urdu"
+    "language": "Urdu",
+    "multikey1": {
+      "2f4318ed9b78535b8822c440f370699f": "dc651139e571d8fef4cfb58904afe7b6"
+    }
   },
   {
     "name": "DD Sahayadri",
@@ -3912,9 +4092,13 @@
     "key": "0f93eac75dbc0b8ff70cc084d1f83061",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_Oriya.png",
     "multikey": {
-      "19980267d4775f2ebaac0db1e0e89e3a": "0f93eac75dbc0b8ff70cc084d1f83061"
+      "fdc706fbeed957f09c0fcf90f2c135ee": "5d1cce4c69b9ce89dc9917d75060721e",
+      "71c14c9a7f765553b069e7cb91e368f1": "015ab8229f02337bfadfe46db3783326"
     },
-    "language": "Odia"
+    "language": "Odia",
+    "multikey1": {
+      "19980267d4775f2ebaac0db1e0e89e3a": "0f93eac75dbc0b8ff70cc084d1f83061"
+    }
   },
   {
     "name": "Tarang",
@@ -3925,9 +4109,13 @@
     "key": "59b29463ce967c41658522cfcf1c409c",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Tarang_TV.png",
     "multikey": {
-      "7ce9e0ffd01256d885f20f2dbd483a81": "59b29463ce967c41658522cfcf1c409c"
+      "b12278c71b595a01b919722669460221": "604b0ea934690eb956346f56a1f496b8",
+      "713e811541e157ca874ffe1db3f7c470": "d240aae90083fdd81bf03f43135203ef"
     },
-    "language": "Odia"
+    "language": "Odia",
+    "multikey1": {
+      "7ce9e0ffd01256d885f20f2dbd483a81": "59b29463ce967c41658522cfcf1c409c"
+    }
   },
   {
     "name": "OTV",
@@ -4176,9 +4364,13 @@
     "key": "c9dfc42fc68874e47e5ffd57c9a7cb9d",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Nepal_one.png",
     "multikey": {
-      "91184d3e4af75dda82ee510c148181ef": "c9dfc42fc68874e47e5ffd57c9a7cb9d"
+      "0b98f4f041ec5bc8bc1453320589eecf": "21dabdc3c0c9f9e49519e142794d1fc4",
+      "f82dc357ca2f513c8db2fb089a138682": "7a61c8ce7c5052f5f15978cec0fbd7d9"
     },
-    "language": "Nepali"
+    "language": "Nepali",
+    "multikey1": {
+      "91184d3e4af75dda82ee510c148181ef": "c9dfc42fc68874e47e5ffd57c9a7cb9d"
+    }
   },
   {
     "name": "Zee Sarthak",
@@ -4327,9 +4519,13 @@
     "key": "f9fd54469f57b13bd145b5b9b59ba8a0",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kairali_WE_TV.png",
     "multikey": {
-      "379adaf3d1135dea99716a8947742280": "f9fd54469f57b13bd145b5b9b59ba8a0"
+      "485b045307385d6da119336eab2d678a": "2d4b1acd51450f0980c4e9524b8b06fe",
+      "1e93ac71955659c58fa0a231d470bed3": "57a31238981f86e0638e699b62654893"
     },
-    "language": "Malayalam"
+    "language": "Malayalam",
+    "multikey1": {
+      "379adaf3d1135dea99716a8947742280": "f9fd54469f57b13bd145b5b9b59ba8a0"
+    }
   },
   {
     "name": "9X Tashan",
@@ -4370,9 +4566,13 @@
     "key": "3c4ac4012b39a55a94618381ed00c4b4",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Vissa_TV.png",
     "multikey": {
-      "c413d334b2825a16bce176b426db953e": "3c4ac4012b39a55a94618381ed00c4b4"
+      "9103c668d7e158e991006b4dcb8d5cf9": "a4309b6cfaf55c3253ab0f28a5e3703e",
+      "2e9ec98691065911838e70c980809cf5": "154777a251c11f9f30068b31516b49e0"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "c413d334b2825a16bce176b426db953e": "3c4ac4012b39a55a94618381ed00c4b4"
+    }
   },
   {
     "name": "Sangeet Marathi",
@@ -4400,9 +4600,13 @@
     "key": "15a1dc309da43401ad2415e6201ff084",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Raj_Music_Telugu.png",
     "multikey": {
-      "f3634373f68d5959b7f881af8669f47e": "15a1dc309da43401ad2415e6201ff084"
+      "106dad40e1505bd0853af584ad8a5d5c": "a9a04226263be4bb0d22e22d1b0e7086",
+      "e89e479d61455d30bab1c667fb879215": "e512ec5d779fd3d92e770921c4a879d6"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "f3634373f68d5959b7f881af8669f47e": "15a1dc309da43401ad2415e6201ff084"
+    }
   },
   {
     "name": "Raj Music Malayalam",
@@ -4413,9 +4617,13 @@
     "key": "051b72f128d9e1cfc07edc5c72eb3b1f",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Raj_Music_Malayalam.png",
     "multikey": {
-      "27e4a49618e55cc094edba05269a69a3": "051b72f128d9e1cfc07edc5c72eb3b1f"
+      "81e2f0220f6950b7ba4e0e8e68fbf6f8": "44a351b2b84094d575b54fa4a2cf4a20",
+      "59775e5570e35e73a9fdd0cdb4f10cbd": "2d6dbcdc1db368a3a38b22f1dfba726e"
     },
-    "language": "Malayalam"
+    "language": "Malayalam",
+    "multikey1": {
+      "27e4a49618e55cc094edba05269a69a3": "051b72f128d9e1cfc07edc5c72eb3b1f"
+    }
   },
   {
     "name": "Sangeet Bangla",
@@ -4613,9 +4821,13 @@
     "key": "a9d4d809e74edc7625c4fe7ffc9e4647",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Movies_HD.png",
     "multikey": {
-      "a78f7295d78453c69f9849d40095be2d": "a9d4d809e74edc7625c4fe7ffc9e4647"
+      "9b608f7ebaa85045a84ca1ad57f752cf": "fb057aa26eaa860fab662ce439f7912f",
+      "ec20650df1c05eb28f27abfea9896127": "a5a441ddedde99fe45403abd05acd3af"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "a78f7295d78453c69f9849d40095be2d": "a9d4d809e74edc7625c4fe7ffc9e4647"
+    }
   },
   {
     "name": "Sony Pix HD",
@@ -4643,9 +4855,13 @@
     "key": "2f1d9d18643bbbc8f0f00590cf9175ba",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Channel_News_Asia_International.png",
     "multikey": {
-      "a46b1c3e710f5485bebd0c689c2694b0": "2f1d9d18643bbbc8f0f00590cf9175ba"
+      "6fbe0a3e3bb35cb5b60ee5cf096b87e0": "1b5bdc30f80fe34d480bbd41f778e9b1",
+      "4decca9abcbc5d5ab99c7de804de952b": "8923be30430895fde73c5bc5609f0759"
     },
-    "language": "English"
+    "language": "English",
+    "multikey1": {
+      "a46b1c3e710f5485bebd0c689c2694b0": "2f1d9d18643bbbc8f0f00590cf9175ba"
+    }
   },
   {
     "name": "Jonack",
@@ -5081,9 +5297,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_State_UK_UP.png",
     "multikey": {
-      "null": "null"
+      "334bef9fd20b5a0da9e6b39fd4c14f5a": "84a28e2b220053ccbffc1caea45b8834",
+      "69663475049a5d41bf2c0de5b29d99e0": "11a806653fc6e95bf5497da81d8be1bd"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "Peace of Mind",
@@ -5128,9 +5348,13 @@
     "key": "cd5d005670ac0792ca3eb782c0e8d42a",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Divya_TV.png",
     "multikey": {
-      "8cb14e9e7df25f9db0173562fe18374b": "cd5d005670ac0792ca3eb782c0e8d42a"
+      "be91a048c6625eefa06cd93f1429e852": "17aae817b6f3561e11d09924e9ad7b9b",
+      "d0a7f6fb76995ac0999224b0a7332b9b": "e2661448bb4aa9861bf3b82eaa2f3952"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "8cb14e9e7df25f9db0173562fe18374b": "cd5d005670ac0792ca3eb782c0e8d42a"
+    }
   },
   {
     "name": "Tunes 6",
@@ -5255,9 +5479,13 @@
     "key": "fd7eb438ff90f8412832e230dd8db804",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/sonic_Hindi.png",
     "multikey": {
-      "14af5805a98f52bdb1001f47ee99a211": "fd7eb438ff90f8412832e230dd8db804"
+      "67573ee847d454cd915be0f336f26626": "907a34ec86b6edc26cb1249fd5ea139f",
+      "4d43b2a2743354c983c599407ff2a074": "893a1d6edade1e2c24e6e02c6ed60be3"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "14af5805a98f52bdb1001f47ee99a211": "fd7eb438ff90f8412832e230dd8db804"
+    }
   },
   {
     "name": "Cartoon Network Hindi",
@@ -5268,9 +5496,13 @@
     "key": "4cfddb414841586f0f992f2810ec2931",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHindi.png",
     "multikey": {
-      "dfdcfe466f865e51ac6b9345a03478fc": "4cfddb414841586f0f992f2810ec2931"
+      "2fda7c9758d755a7b20df67b9399dc3e": "7114bfe12557990eb1b7ec36e3fe36fe",
+      "67be117a56e956b68e4314218f6742dd": "525f6759309ef9e47d73f71fe4cd5129"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "dfdcfe466f865e51ac6b9345a03478fc": "4cfddb414841586f0f992f2810ec2931"
+    }
   },
   {
     "name": "Cartoon Network Tamil",
@@ -5364,9 +5596,13 @@
     "key": "e88dea9bf23509ea98d60b42d6e87e1b",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sri_Sankara.png",
     "multikey": {
-      "efd0de01ba8150a2bff5749de5ec2a91": "e88dea9bf23509ea98d60b42d6e87e1b"
+      "ba2195b1cdad5cfa86fdd26d21f5d7a1": "5f9042077529a830591719e99d6f5359",
+      "5b7e52cf668e545985933f6ec83974d9": "ddc178081ed4467954d6eabf574d8ada"
     },
-    "language": "Kannada"
+    "language": "Kannada",
+    "multikey1": {
+      "efd0de01ba8150a2bff5749de5ec2a91": "e88dea9bf23509ea98d60b42d6e87e1b"
+    }
   },
   {
     "name": "Thanthi TV",
@@ -5428,9 +5664,13 @@
     "key": "8612c95d2f5dcceeb9e2833e61559caa",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Angel_TV_HD.png",
     "multikey": {
-      "e5c3d053d8ba50d6bdfa53d65178d7ed": "8612c95d2f5dcceeb9e2833e61559caa"
+      "cbf83fb8d7175d9189197c86e5968a6f": "b1870e24a35c47106704425265b1691b",
+      "01efa2d10405594da3abfcf7fa447dee": "2af7119cdd721a9c78cba0d0b0ec2ba0"
     },
-    "language": "Tamil"
+    "language": "Tamil",
+    "multikey1": {
+      "e5c3d053d8ba50d6bdfa53d65178d7ed": "8612c95d2f5dcceeb9e2833e61559caa"
+    }
   },
   {
     "name": "Euro News",
@@ -5633,9 +5873,13 @@
     "key": "815eae924aab66f4592f2263f11ced7c",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Vedic_TV.png",
     "multikey": {
-      "cf589680e9f051e6b75e576ffff707d2": "815eae924aab66f4592f2263f11ced7c"
+      "9535408432175864ac5bc53c745fa102": "13e34abfe0b0087c268d239a09156a7b",
+      "e79125f95bc5590b848826f1c44a334e": "9f7c3b06108bef1aac2feae148130a29"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "cf589680e9f051e6b75e576ffff707d2": "815eae924aab66f4592f2263f11ced7c"
+    }
   },
   {
     "name": "Vendhar TV",
@@ -5768,9 +6012,13 @@
     "key": "d8041451c3d87390b3355b6d8791ec30",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Times_Now_HD.png",
     "multikey": {
-      "52052ddade78595fa7aa099f23e68c50": "d8041451c3d87390b3355b6d8791ec30"
+      "7cda9d2a443051d8aee7630795698a1e": "a4f6c583ad0e020112b9dad3fbd4154f",
+      "618059f924bf503985d623e784a375f3": "76a266cd498e4b5f68d1f2d4464e0c89"
     },
-    "language": "English"
+    "language": "English",
+    "multikey1": {
+      "52052ddade78595fa7aa099f23e68c50": "d8041451c3d87390b3355b6d8791ec30"
+    }
   },
   {
     "name": "MNX HD",
@@ -5845,9 +6093,13 @@
     "key": "c6a04b8ddebffa6e4e72876e76ec02d7",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Osar_Movies.png",
     "multikey": {
-      "dffd8ff7e53252f2bceed480c648da34": "c6a04b8ddebffa6e4e72876e76ec02d7"
+      "13470b4f43ef5f41950b5831b20d1506": "7d301b58a648d1df9b69129f7c53ddab",
+      "c25e4bc14f0258ab9d35d4b07aa1de92": "d191502bce6f4936388c9fcb7a7e27b2"
     },
-    "language": "Bhojpuri"
+    "language": "Bhojpuri",
+    "multikey1": {
+      "dffd8ff7e53252f2bceed480c648da34": "c6a04b8ddebffa6e4e72876e76ec02d7"
+    }
   },
   {
     "name": "TV5 Monde",
@@ -6410,9 +6662,13 @@
     "key": "4cfdafe4ae09154a36bb67ccf0b3cb0a",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Pitaara.png",
     "multikey": {
-      "4c995b907514568484db8e91981ed1a2": "4cfdafe4ae09154a36bb67ccf0b3cb0a"
+      "80795848d4c25f7b84949c476291f1f5": "7ecd9f265b139fa242162dd8ba1b8c3e",
+      "a7648e85bbcf5e30912ad406b627ce5f": "b134e5efb57ae934743898a3f5ed5470"
     },
-    "language": "Punjabi"
+    "language": "Punjabi",
+    "multikey1": {
+      "4c995b907514568484db8e91981ed1a2": "4cfdafe4ae09154a36bb67ccf0b3cb0a"
+    }
   },
   {
     "name": "R Plus",
@@ -6703,9 +6959,13 @@
     "key": "a11f3a77dd21949db09b26264f75fee3",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Calvary.png",
     "multikey": {
-      "5a1365ec11ce51e0b5fad16a68c9416b": "a11f3a77dd21949db09b26264f75fee3"
+      "d3cd63dce6945acfb4d5b0156bb05023": "6f6a0ff9a99e8ab4de8fe1cf554733b7",
+      "f57b69e50bf950938bb79258bdefcab9": "0b28d630a386406730106fdcea251a3f"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "5a1365ec11ce51e0b5fad16a68c9416b": "a11f3a77dd21949db09b26264f75fee3"
+    }
   },
   {
     "name": "TEST1 HD",
@@ -7490,6 +7750,10 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Movies.png",
     "multikey": {
+      "587cd1a4b36e5f25b3b4177277732fcc": "0cd3bdc9e5d43a22bda431ee1ab23dd8",
+      "273a6c0640945832ba8bede9bec8247d": "9983e3c8a0fc964aabd459d194b82e2f"
+    },
+    "multikey1": {
       "null": "null"
     }
   },
@@ -7502,9 +7766,13 @@
     "key": "445450834250887830adbde7c75caa2b",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_HD.png",
     "multikey": {
-      "c94a85da7e44563f8f3a687b5bef641c": "445450834250887830adbde7c75caa2b"
+      "0f46a46d19a55c88b6dd43f407e830f8": "3ac3a6ca9363c61b1f9e81d84a94d1fe",
+      "89323a665d415d0cae84e207adbd5e3e": "85526b5461be2ea56ab16bb06a579638"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "c94a85da7e44563f8f3a687b5bef641c": "445450834250887830adbde7c75caa2b"
+    }
   },
   {
     "name": "Star Gold Select HD",
@@ -7548,6 +7816,10 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Suvarna.png",
     "multikey": {
+      "631ced2c2e245d54845e9ed22cd86c52": "9c8f6160a437f19b28689a3433b8d42d",
+      "93beed28e41e5184a5766e942e04e8ce": "52faf2a0389db8f771b32649cb0b0c7c"
+    },
+    "multikey1": {
       "null": "null"
     }
   },
@@ -7592,9 +7864,13 @@
     "key": "4449938d983c27cc7e154ba51260aa24",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Music.png",
     "multikey": {
-      "d66e0a9cac2853119c87b37d5dd7d25d": "4449938d983c27cc7e154ba51260aa24"
+      "0100be8683a55be6a9aa13b51e728f71": "bb4c85a27bafd5f0324ee1ee16a553d1",
+      "16288317034c5e97a9aaac190977105d": "b54f4dc447fb07b57a8de406fdecfc4c"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "d66e0a9cac2853119c87b37d5dd7d25d": "4449938d983c27cc7e154ba51260aa24"
+    }
   },
   {
     "name": "Vijay Super",
@@ -7655,9 +7931,13 @@
     "key": "4f4c689aaeb72b0f31e531215a139726",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Gold.png",
     "multikey": {
-      "59060fae4daf542b9b0dd6a361b62b95": "4f4c689aaeb72b0f31e531215a139726"
+      "0cba9ae687f85521a31c8db0d1a21aa1": "38039ea95509a3e7ac3e51383cd7f0e2",
+      "9c4e0451d59051ce935201be970e6ac0": "553802b1c0037ca9bc182bcf321bc72c"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "59060fae4daf542b9b0dd6a361b62b95": "4f4c689aaeb72b0f31e531215a139726"
+    }
   },
   {
     "name": "Star Maa",
@@ -7701,9 +7981,13 @@
     "key": "7376df32ffb262044743208aa3224f10",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Suvarna_Plus.png",
     "multikey": {
-      "0ae4033bf5cb57d2a5b5ef72c5dab0ea": "7376df32ffb262044743208aa3224f10"
+      "872124cc42f4562a948ba23af4d4424a": "d4569b9842da662ef38175274436e9b0",
+      "fc3c7d4408595bed85f7a1a3d086154e": "7679f94ffa701a75a55cb9bf7b883cb4"
     },
-    "language": "Kannada"
+    "language": "Kannada",
+    "multikey1": {
+      "0ae4033bf5cb57d2a5b5ef72c5dab0ea": "7376df32ffb262044743208aa3224f10"
+    }
   },
   {
     "name": "Star Utsav",
@@ -7748,9 +8032,13 @@
     "key": "f20bf73b9339106ce55484c1d9822cfd",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMarathi.png",
     "multikey": {
-      "70ce79e941ac5b308f3fd8fc171fa3f7": "f20bf73b9339106ce55484c1d9822cfd"
+      "2b3882ffb9ac569b959523af251c3c78": "c50b9011aa30cd8ad390ebd9f8746eec",
+      "d33accf9e2d25a2cbde6bb63fd6659f1": "87cc8c753caf0f9d18c6d547c2175011"
     },
-    "language": "Marathi"
+    "language": "Marathi",
+    "multikey1": {
+      "70ce79e941ac5b308f3fd8fc171fa3f7": "f20bf73b9339106ce55484c1d9822cfd"
+    }
   },
   {
     "name": "Asianet Movies",
@@ -8539,9 +8827,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Lokshahi_News.png",
     "multikey": {
-      "null": "null"
+      "01e6a3d4883f5b3b8883c72b98a88a14": "0fcc2d76ff46d89092ae7d96b7ceea7c",
+      "a4a42d25093652de88cb8d7b9f7c4f60": "07a4b953211e7923aab8c291be5817c1"
     },
-    "language": "Marathi"
+    "language": "Marathi",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "Eurosport",
@@ -8655,9 +8947,13 @@
     "key": "1aaad81489784cef4402f4e1e6fea612",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Infinity_SD.png",
     "multikey": {
-      "0182f1ff69df5a58b5073d1bbc24fa8f": "1aaad81489784cef4402f4e1e6fea612"
+      "1a82ac5a9ee25c66879b5ef3cacb997f": "afe458214adc548899671ce168e62a4d",
+      "563887949a30557b901b37e32e47ac22": "50b05423d07999a28276976c1ad793a5"
     },
-    "language": "English"
+    "language": "English",
+    "multikey1": {
+      "0182f1ff69df5a58b5073d1bbc24fa8f": "1aaad81489784cef4402f4e1e6fea612"
+    }
   },
   {
     "name": "Colors Marathi SD",
@@ -8668,9 +8964,13 @@
     "key": "deca7c933b6aa0c968c2620c46130360",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Marathi_SD.png",
     "multikey": {
-      "d60fa0c54e625171a1f6594a41b727c6": "deca7c933b6aa0c968c2620c46130360"
+      "f7d607c04ff958f9828506d63dd72b11": "38f36c8f92ea822155359b69c58a1425",
+      "f93e469744e35bac8510f2b9ed4d7a2c": "aba589e00cd3cbdc5265f8f098f0e256"
     },
-    "language": "Marathi"
+    "language": "Marathi",
+    "multikey1": {
+      "d60fa0c54e625171a1f6594a41b727c6": "deca7c933b6aa0c968c2620c46130360"
+    }
   },
   {
     "name": "DD Arunprabha",
@@ -8998,9 +9298,13 @@
     "key": "66e77c7cf5c7f654c68f05455f44fea0",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_SD.png",
     "multikey": {
-      "5727d2eea91255a3abcad8bf6e97cee6": "66e77c7cf5c7f654c68f05455f44fea0"
+      "9353731320bc50bfafeb9c5e18c9db36": "e1aa3d9f9e6508f1688bed8ea9f168c7",
+      "f3d194351b995964b2325a53f979de61": "d82223f3c7404305bf283ebf910a3e20"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "5727d2eea91255a3abcad8bf6e97cee6": "66e77c7cf5c7f654c68f05455f44fea0"
+    }
   },
   {
     "name": "Colors Bangla SD",
@@ -9028,9 +9332,13 @@
     "key": "e10e2c975c0771fa74cc2f70d5bac140",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Kannada_SD.png",
     "multikey": {
-      "de4783d8f87058fea520b87c28c9fd3e": "e10e2c975c0771fa74cc2f70d5bac140"
+      "bc49d5c179745e55845665b55df470ab": "6ab408682dcec90edf3dff85cc716334",
+      "393c46ec63b35ef5ad27bb668e51dffe": "fb7cf9686938d556317ae0eb91dfe82a"
     },
-    "language": "Kannada"
+    "language": "Kannada",
+    "multikey1": {
+      "de4783d8f87058fea520b87c28c9fd3e": "e10e2c975c0771fa74cc2f70d5bac140"
+    }
   },
   {
     "name": "Colors Tamil",
@@ -9058,9 +9366,13 @@
     "key": "22da170bb5ae36ef5cab42b3842658d8",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Disney_Channel.png",
     "multikey": {
-      "400d0f354dca5d44a540cd80db766f4c": "22da170bb5ae36ef5cab42b3842658d8"
+      "bb388508e8115e99a9d47adc9ff75a05": "a1f994be722f62762ae54b31e54e9aa0",
+      "b9b687a7c29b51a397012e44db459008": "90e01b578e0fc3630f4aacfb9d4220e1"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "400d0f354dca5d44a540cd80db766f4c": "22da170bb5ae36ef5cab42b3842658d8"
+    }
   },
   {
     "name": "Disney Junior",
@@ -9122,9 +9434,13 @@
     "key": "b2b0db9965848d72fc3c13bf09724e83",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Hungama.png",
     "multikey": {
-      "a24c34e396d75a18bce46aa471f1e164": "b2b0db9965848d72fc3c13bf09724e83"
+      "a0a9e8b52e6c54e79ad9b828fe197bfd": "23be7413f650ba3bb1acc07ca71bbf8f",
+      "f1da7b6a6f59593c834b971461aa0eb9": "4313619138bbf79b92234e81cbdb323f"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "a24c34e396d75a18bce46aa471f1e164": "b2b0db9965848d72fc3c13bf09724e83"
+    }
   },
   {
     "name": "Super Hungama",
@@ -9335,9 +9651,13 @@
     "key": "1f95f36123e7e9a77c9b18a06ee4448c",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Nandighosha.png",
     "multikey": {
-      "052b654d12d25f8abf9e4f0066706a80": "1f95f36123e7e9a77c9b18a06ee4448c"
+      "ff188c3fff735d0c94743a16635455bf": "3894513b3cae67415c5b22576ca96f71",
+      "214692c772125033ad75b5a838dbbb72": "13abde4855cabfc03be5af1b09568ec6"
     },
-    "language": "Odia"
+    "language": "Odia",
+    "multikey1": {
+      "052b654d12d25f8abf9e4f0066706a80": "1f95f36123e7e9a77c9b18a06ee4448c"
+    }
   },
   {
     "name": "KITE VICTERS",
@@ -9409,9 +9729,13 @@
     "key": "021ff731e742f4b30a54323eadc552ab",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexSuperhit.png",
     "multikey": {
-      "4480bdbec1b05f5bb6f2227d4284f045": "021ff731e742f4b30a54323eadc552ab"
+      "ade44c346c555fae9de0d8fbc1be65f9": "12208829574e5df4940be8eadc12d631",
+      "e6155ab8c7085be892141ab0bee9fffb": "8295ae40c472be09795ce9bbdd9524a6"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "4480bdbec1b05f5bb6f2227d4284f045": "021ff731e742f4b30a54323eadc552ab"
+    }
   },
   {
     "name": "Shemaroo MarathiBana",
@@ -10030,9 +10354,13 @@
     "key": "b9d023a94f752563deb28d745a231c55",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Subharti.png",
     "multikey": {
-      "bcd14df4dee85951b937acdf25caf837": "b9d023a94f752563deb28d745a231c55"
+      "8062f34f71be5092b7ee64346ecb5aff": "20764b27ee032caf84f33f628ead2205",
+      "77e22bde18c752299bd1f1a7a4c8f620": "b0bb516ec42ea2ee484480f5127d4667"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "bcd14df4dee85951b937acdf25caf837": "b9d023a94f752563deb28d745a231c55"
+    }
   },
   {
     "name": "Punjab School TV",
@@ -10764,9 +11092,13 @@
     "key": "9b4051847231c9e1fd717df5aa5e0eea",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Luxe_TV.png",
     "multikey": {
-      "e8b0b960d29658969d74da596e2787e1": "9b4051847231c9e1fd717df5aa5e0eea"
+      "8e238bad8df05d9c8dd8061190efc23a": "fa56a363f052af001a3fac526a9001b3",
+      "5671b3f7780155f8ace5ca554cd07c21": "a0d1d1b0e9863b8431092c283523969f"
     },
-    "language": "English"
+    "language": "English",
+    "multikey1": {
+      "e8b0b960d29658969d74da596e2787e1": "9b4051847231c9e1fd717df5aa5e0eea"
+    }
   },
   {
     "name": "Bharat AtoZ",
@@ -10896,9 +11228,13 @@
     "key": "2aba6c5ba76c24e6567af7d0f6fb6bab",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/NK_TV.png",
     "multikey": {
-      "dc5c334febb75fb2bf0dd71c89c39814": "2aba6c5ba76c24e6567af7d0f6fb6bab"
+      "1e07fb02534e561b967deec8bb05b974": "3d8e93d211ed8dbdd173801877535375",
+      "5433374047f45f68971cb0932b7b8d9f": "682c930c5d05b4e49d577b1c48aac5c2"
     },
-    "language": "Assamese"
+    "language": "Assamese",
+    "multikey1": {
+      "dc5c334febb75fb2bf0dd71c89c39814": "2aba6c5ba76c24e6567af7d0f6fb6bab"
+    }
   },
   {
     "name": "Buletin India",
@@ -11072,9 +11408,13 @@
     "key": "967ee96e00b22453af8068b2eb862104",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Studio_Yuva_Alpha.png",
     "multikey": {
-      "cbe465730345588aa0c342817141a045": "967ee96e00b22453af8068b2eb862104"
+      "b738638d052e567ca75e107e9ad4c179": "de21ab4b14f90d9526e325a3583def67",
+      "f9a29341572b56a9b65f160d32b8fdfd": "3c9aeea309253ca6a0ebcb058ffd38fe"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "cbe465730345588aa0c342817141a045": "967ee96e00b22453af8068b2eb862104"
+    }
   },
   {
     "name": "Jan Setu News",
@@ -11134,9 +11474,13 @@
     "key": "2509aac0c21ca795b28d3e3ed3ad96df",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AndPictures.png",
     "multikey": {
-      "5d495d29b3e754748389f04dab476c89": "2509aac0c21ca795b28d3e3ed3ad96df"
+      "b4c6014d89505062bc35dee0ed519bed": "2eac17b4204a2fa7a0f67ce63288fafe",
+      "44fe94d36c805cb19068afa8afefa67d": "807af52ba671f10c1127cf7901b16b0a"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "5d495d29b3e754748389f04dab476c89": "2509aac0c21ca795b28d3e3ed3ad96df"
+    }
   },
   {
     "name": "Z10 TV",
@@ -11708,9 +12052,13 @@
     "key": "5457190e73230fcdc5cf95b34ed621a3",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png",
     "multikey": {
-      "a0b29ecb16a35deebb75b04581a858d9": "5457190e73230fcdc5cf95b34ed621a3"
+      "ff1db9e9611b5d24926585d15d7ab978": "2fd403d17aa3ee790b95b5b2caec3242",
+      "3e6555b4769259a7a152686313e8d297": "9e4fd73f984df4b3d5825ffbedce8c4c"
     },
-    "language": "Gujarati"
+    "language": "Gujarati",
+    "multikey1": {
+      "a0b29ecb16a35deebb75b04581a858d9": "5457190e73230fcdc5cf95b34ed621a3"
+    }
   },
   {
     "name": "PMC Telugu",
@@ -12355,9 +12703,12 @@
     "key": "44279cdeb88e7ded20a886f4128119f1",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/3_0_TV.png",
     "multikey": {
-      "63b760600b975e5c99218e4cde3147d4": "44279cdeb88e7ded20a886f4128119f1"
+      "9a751b77986e5e31808ccb365cfadc7a": "02de87be647082cbd833cc64aa300b96"
     },
-    "language": "English"
+    "language": "English",
+    "multikey1": {
+      "63b760600b975e5c99218e4cde3147d4": "44279cdeb88e7ded20a886f4128119f1"
+    }
   },
   {
     "name": "Shekinah TV",
@@ -13171,9 +13522,13 @@
     "key": "ee5a3f735af98df545d9a9fb83e8b109",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Prime_9_News.png",
     "multikey": {
-      "954ecbf5935b5f42b62d75af8b475ab1": "ee5a3f735af98df545d9a9fb83e8b109"
+      "184eacbb69bb5e0fa0e3aa4f8860b6fe": "8c9be2ce9f87ea64d5c8f7510c952e2b",
+      "a3867b77f217570db503859200c88b12": "203668001d03361bcab11312c7df2e38"
     },
-    "language": "Telugu"
+    "language": "Telugu",
+    "multikey1": {
+      "954ecbf5935b5f42b62d75af8b475ab1": "ee5a3f735af98df545d9a9fb83e8b109"
+    }
   },
   {
     "name": "Wild Earth",
@@ -13352,9 +13707,13 @@
     "key": "8822f0168bbf58fb70f4171c92ad61bb",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmolCinema2.png",
     "multikey": {
-      "521f555c43e25d75a2a532a35358cee6": "8822f0168bbf58fb70f4171c92ad61bb"
+      "67128bfb5099549095d957ca4d1c107a": "c9f0fcbcfbe64926bba574809b40eeb6",
+      "40f7535ea39f50f780eb12c80f53aeb3": "79972bab850dd4d5e9352c4b44aeda3a"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "521f555c43e25d75a2a532a35358cee6": "8822f0168bbf58fb70f4171c92ad61bb"
+    }
   },
   {
     "name": "News State Bihar Jharkhand",
@@ -13750,9 +14109,13 @@
     "key": "ae32fe7ebb479bd12f3ad8ee79f55336",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Daily_Post_PHH.png",
     "multikey": {
-      "2e294fab26295713a0978326d9b95235": "ae32fe7ebb479bd12f3ad8ee79f55336"
+      "c4f990346fbe543aba209ff96df6b3e2": "9111115e961f4e769e36909100cc4877",
+      "c7376ecb812851fe9686368a4e477d62": "5f1a44f32494ceba091eea0b5f4f6b49"
     },
-    "language": "Punjabi"
+    "language": "Punjabi",
+    "multikey1": {
+      "2e294fab26295713a0978326d9b95235": "ae32fe7ebb479bd12f3ad8ee79f55336"
+    }
   },
   {
     "name": "Sadhna Gold",
@@ -13934,6 +14297,14 @@
     "key": "1db80925a9a8459894b7d1b21feca687",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/National_News.png",
     "multikey": {
+      "63174b51bb41505194c7f3fd0c8b6100": "b0fc0a95579caafb5e518267194df9b1",
+      "9b9c01249eba8e5bf606a60a37591275": "a7a2825904738bc13276638595c92ea5",
+      "74773e25a26b334e6d11b19432d61ad6": "5eb2009cd951c5e01544df3c1dedb99b",
+      "42542c4e5d99ea7fd3213bcb7edf0997": "188ea90afe390124d0b6024d7608a755",
+      "048c0030e91d574a8de6edc4afa3f1ec": "1db80925a9a8459894b7d1b21feca687",
+      "edeb1e67125e341e7cd17b7c1f155d0e": "3a08f68513a332853de9f343efe154c9"
+    },
+    "multikey1": {
       "048c0030e91d574a8de6edc4afa3f1ec": "1db80925a9a8459894b7d1b21feca687"
     }
   },
@@ -14296,9 +14667,13 @@
     "key": "584638cd879c779e9a13c738abb08c25",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/BHStyle_Icon.png",
     "multikey": {
-      "540244f53a795ad1a5d9abc64672b83a": "584638cd879c779e9a13c738abb08c25"
+      "6f483419324752c9991af55fc42b2ee7": "26d3d20d64ba5df3cdb32aa2705ffb8a",
+      "7eeb0b6baeec570e8290b0165696b7f0": "a0156f2d60260a668a9a0e6042573654"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "540244f53a795ad1a5d9abc64672b83a": "584638cd879c779e9a13c738abb08c25"
+    }
   },
   {
     "name": "Bollywood Masala",
@@ -14588,9 +14963,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/NewsCapital_Gujarat.png",
     "multikey": {
-      "null": "null"
+      "ca25e4b8251253aa9941e2c559517f30": "a302b92b12a09e55f46805b8c275ec66",
+      "443e7b40a6955a129ff966d581f9df23": "23a27e27e30cd25379cc7de0f4b02058"
     },
-    "language": "Gujarati"
+    "language": "Gujarati",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "Thanthi One",
@@ -14601,9 +14980,13 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Thanti_One.png",
     "multikey": {
-      "null": "null"
+      "8c74bf51135a55f69288cd01fbbe0b5f": "7d5c7e15716a1255dd0724aff7c3b9ba",
+      "511c9ad893a65f018b22297db856d967": "1ce34d2aa3380b468f0f14a649212578"
     },
-    "language": "Tamil"
+    "language": "Tamil",
+    "multikey1": {
+      "null": "null"
+    }
   },
   {
     "name": "Hiff Movies",
@@ -14715,9 +15098,16 @@
     "key": "aaa4c1f33768f4f9f4799cf9ed356785",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Captain.png",
     "multikey": {
-      "876b3301529f57faa642c44edfafa74e": "aaa4c1f33768f4f9f4799cf9ed356785"
+      "27fe6dd227eb5b11894bf19cb66fd034": "f225349f3f2343c4636807bf6ed74f82",
+      "486b36ed7d2158779825b4a4d2ebbf3c": "1a12f5adedf2a2dc00909c6146af0a88",
+      "f9af73474d705009b596fe953d48780c": "fddc3ac52b9bfb0cd883c4baa80e3b4d",
+      "171aaa89bcc8558792471cd1f58c869b": "59f82099a3fc4334ed48479aa9107df3",
+      "99b80e5bd67e5c6eadf1d734b451c098": "784a6170cb9aa5acd6f58a54849b5e6c"
     },
-    "language": "Bhojpuri"
+    "language": "Bhojpuri",
+    "multikey1": {
+      "876b3301529f57faa642c44edfafa74e": "aaa4c1f33768f4f9f4799cf9ed356785"
+    }
   },
   {
     "name": "Vistaar News",
@@ -14821,9 +15211,13 @@
     "key": "28d52890ba8be1900b3a96a90a343853",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Naxatra_News_Hindi.png",
     "multikey": {
-      "530b7676257854718e3718c4f775cdb2": "28d52890ba8be1900b3a96a90a343853"
+      "35472e9df5455a90801d1e0057c168a7": "478e5f3c7e03b414128180bfeaee0117",
+      "2b18665e9f1c58df91e181047d52ef56": "51823c23b9bd564d90dfed98dd6bd563"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "530b7676257854718e3718c4f775cdb2": "28d52890ba8be1900b3a96a90a343853"
+    }
   },
   {
     "name": "Sai TV Telugu",
@@ -14954,6 +15348,10 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_Picture.png",
     "multikey": {
+      "0e7b240148b65bef932dffcad53dee8e": "cad0a3c624e2bc2548abec44af285676",
+      "361676e3fdd35743bcad0d240d4b75c5": "2f2e5babfe2d5e31eeb683c12572d17e"
+    },
+    "multikey1": {
       "null": "null"
     }
   },
@@ -14966,9 +15364,13 @@
     "key": "b29afa97e86a3df924dec4ba47bd84eb",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_Picture_HD.png",
     "multikey": {
-      "0cb8027f563f5f32b27900a4a15c065f": "b29afa97e86a3df924dec4ba47bd84eb"
+      "d9bd450b1b435481948cf8a2860ed59e": "e965450ff844f54a26a6a9a9a141c9fb",
+      "d38892cc44be5800af0607090a387bb9": "1912473752c7d36fb092fd67f2890e16"
     },
-    "language": "Marathi"
+    "language": "Marathi",
+    "multikey1": {
+      "0cb8027f563f5f32b27900a4a15c065f": "b29afa97e86a3df924dec4ba47bd84eb"
+    }
   },
   {
     "name": "Smriti Patra TV",
@@ -17809,9 +18211,13 @@
     "key": "d8492685fcdc3d1367e86cfc5b685e07",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Nazara.png",
     "multikey": {
-      "531f0c69be995cc88d05324b15af383f": "d8492685fcdc3d1367e86cfc5b685e07"
+      "d03c2504589c50649e87485c7a1e0db8": "2dda49c823ba98dbec017f7029ec14a0",
+      "d16a1559f47e5f039bcfdbfaa541888f": "e7fad23ae3c2c4afe6d0d74f682d9b4a"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "531f0c69be995cc88d05324b15af383f": "d8492685fcdc3d1367e86cfc5b685e07"
+    }
   },
   {
     "name": "EPIC Bhojpuri",
@@ -17841,9 +18247,13 @@
     "key": "d2334bc793da0fc97388fea0fcafb052",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gubbare.png",
     "multikey": {
-      "cd89e690aa255ad8ae832a8ab6b72c52": "d2334bc793da0fc97388fea0fcafb052"
+      "92ddc69464b75c08bcfb5943c76c0813": "d7e2d2c41847cbc19a38e5487f764d72",
+      "2c7acd62786e5d919c7f280353dce6e3": "19ded03c9423bc3b2fcedc7cb7b5d6fa"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "cd89e690aa255ad8ae832a8ab6b72c52": "d2334bc793da0fc97388fea0fcafb052"
+    }
   },
   {
     "name": "P18 News",
@@ -18253,9 +18663,13 @@
     "key": "4baf022094dfd9dd90b44f5157f88e7a",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/IDHDHindi.png",
     "multikey": {
-      "ec115aad2fcd5a76a2714c05120878d1": "4baf022094dfd9dd90b44f5157f88e7a"
+      "16732fd61ab659e3b3a411533c71a840": "74f8607972320f740c33084d401150f2",
+      "8fa0359df71659a4bdd06a80096d70f7": "0bd42de051711690e7a4bf6485953e93"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "ec115aad2fcd5a76a2714c05120878d1": "4baf022094dfd9dd90b44f5157f88e7a"
+    }
   },
   {
     "name": "Investigation Discovery HD English",
@@ -18279,9 +18693,13 @@
     "key": "2d5145403548d142cbe2a5f1e25b0d1f",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHDHindi.png",
     "multikey": {
-      "6d03062a210e5ca5bebe18295a7ed53f": "2d5145403548d142cbe2a5f1e25b0d1f"
+      "867bafd52784556c89a9c53b7f8d0443": "2af4937adbd4828b2fc1838791739ce8",
+      "77f1f0309bb95b28b1d5f555d9773957": "4506d3c672bb15523acc6c9a90cd7182"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "6d03062a210e5ca5bebe18295a7ed53f": "2d5145403548d142cbe2a5f1e25b0d1f"
+    }
   },
   {
     "name": "Nation News",
@@ -18341,9 +18759,13 @@
     "key": "808231afe4b919a46e0fed39c8d95f63",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDHin.png",
     "multikey": {
-      "cec7a51dedca5c10b6de7502d7bf0322": "808231afe4b919a46e0fed39c8d95f63"
+      "8f71c371a19651dd8c29aa3799896a9c": "7470d25aa693b8ab29e5d4e012c654d0",
+      "815deadfe83c5086aa53604072de88d0": "45a09c05cda1acff713d379b07abff1a"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "cec7a51dedca5c10b6de7502d7bf0322": "808231afe4b919a46e0fed39c8d95f63"
+    }
   },
   {
     "name": "Discovery HD Tamil",
@@ -18419,9 +18841,13 @@
     "key": "9b5192a1a4b5b408291ba2fe104d6ac8",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetHDHin.png",
     "multikey": {
-      "6920695b57925f3a94588dfee72e8b1c": "9b5192a1a4b5b408291ba2fe104d6ac8"
+      "a46d659a15fe5c71945f56ac2b35b342": "04167d043ce9098d54c56f8593eb9779",
+      "2531fe2b48955aee896294e145769ab1": "e3cad94094b91b29d49d924ef2d3a2aa"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "6920695b57925f3a94588dfee72e8b1c": "9b5192a1a4b5b408291ba2fe104d6ac8"
+    }
   },
   {
     "name": "Investigation Discovery English",
@@ -18445,9 +18871,13 @@
     "key": "353925fb35909b91d7a84cd80bedeb8d",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryScienceHin.png",
     "multikey": {
-      "924722baa49257b6b5fa7aa3712fd38b": "353925fb35909b91d7a84cd80bedeb8d"
+      "4eb222f1ff365f2a96bfe024d2f9551a": "5fe1f03cb862da8e42c898c7e15e7bf3",
+      "e42a0bcd198c5befa753937eaf745ea1": "09b2aeedbbac89368e2624cc151adf01"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "924722baa49257b6b5fa7aa3712fd38b": "353925fb35909b91d7a84cd80bedeb8d"
+    }
   },
   {
     "name": "Cartoon Network Marathi",
@@ -18510,9 +18940,13 @@
     "key": "cdbd04c39f730f0092431c3ffb15bea2",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/TLCHDHindi.png",
     "multikey": {
-      "54f83d4d6b445837b6fb8526a3af4420": "cdbd04c39f730f0092431c3ffb15bea2"
+      "7e4caeb1d65357f197ce1d443fb8fbec": "bca10061134f81601c1531b9b536d8c1",
+      "843aafcfc09f5b078257d8605e141cb5": "af1efe44b276bb6603bc514dfc82fa99"
     },
-    "language": "Hindi"
+    "language": "Hindi",
+    "multikey1": {
+      "54f83d4d6b445837b6fb8526a3af4420": "cdbd04c39f730f0092431c3ffb15bea2"
+    }
   },
   {
     "name": "Swastik TV",
@@ -18958,6 +19392,12 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/rmaxx.png",
     "multikey": {
+      "f33b64db737347749cb540ad43f6dc87": "850f2e661fe5240bbd77498da0c42507",
+      "cdccc106bfa9912b1c781d96d4201280": "8566d52b1ca959a9eb787bf2d60ff51e",
+      "ce0657a6afb02612e96ca1a09c7ec07e": "f2da31162ee2627742bfd21d20424f44",
+      "f5432da8857cad6ac0c8e85b580485d6": "2f9fa187b2a5a71d179bf481f94d237a"
+    },
+    "multikey1": {
       "null": "null"
     }
   },
@@ -19090,14 +19530,18 @@
     "key": "8548b566fc6608a7d3bd601ee5f3d889",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten_HD.png",
     "multikey": {
+      "4ad1bbe0ba195aceb58a6e5f1ee3cc6f": "4804a8a9a97bb14b0488e08942ab85e3",
+      "3cd96ce073bb51428a454251943143b8": "9cf359bd8e323b05248caacc2b4da6c9"
+    },
+    "language": "English",
+    "multikey1": {
       "8ef8595765be890b424ee5d99ef6f953": "adcff05f3aa10995f1efd4b0bb394d49",
       "7a94b1419d77d2e184c7adcd10afc15a": "1c4ce982d24be3d88dc0b1e2e4d74368",
       "8779aa225d6050b3094944e00a2b0059": "841054a0202ce08983f696e563d12941",
       "3525c924e54154b39533d86b1c7a428a": "8548b566fc6608a7d3bd601ee5f3d889",
       "8619386d035251ad9340fc40879a52c6": "9c5fb4a4f95089d9d1a3dc19b0d06e47",
       "81ce3115633b29fe26c88d5ccec3cde2": "84b9fb91c2bf59863d06fa5e0b757a4d"
-    },
-    "language": "English"
+    }
   },
   {
     "name": "Sony Ten 1",
@@ -19121,14 +19565,18 @@
     "key": "8214bd5eb6c21444e8ea644824affd79",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten2_HD.png",
     "multikey": {
+      "84e65beaaafe5025bcfe200dd578b439": "9de2b3c4fab329cc200f5e8fc141a78e",
+      "bc3eb526f6125a33a8f44658daeb03f5": "511554c790f7bd575bd0aa1e9c17f34c"
+    },
+    "language": "English",
+    "multikey1": {
       "91fce77f2f8056f084ed961c7ebe86ed": "8214bd5eb6c21444e8ea644824affd79",
       "7eb23fdb3765a427e5c0b0a1dcd7c7a6": "fe44ecddba1ab9df11c5522d85c39127",
       "060242b563d188a97ac529066c4dcdc3": "d4a4920bb65a879b937a6cf9eb4c1592",
       "aa0992cc96a0815c05619dd5ac448b15": "24a1c23da2922264f06b2be0f24a3894",
       "996b070e24d7d4670d4e39acdc426edd": "429fd3f762e31db48cc8132ba0be525a",
       "9eb13a589c9454e2be1f123b98ebbd09": "dd503e53bc323a51d67c349f3be1993b"
-    },
-    "language": "English"
+    }
   },
   {
     "name": "Sony Ten 2",
@@ -19152,14 +19600,18 @@
     "key": "c87903abbc052e1f21e51ebd928d9cb1",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten3_HD.png",
     "multikey": {
+      "140edf90fa0b5c99864f2442df4df535": "991b51ed2e690c96163a31ae4a6f6452",
+      "c20ba4e9d0635bab9f17b177f0d91039": "fcb4a266539ac7b03ef02c5600c5598d"
+    },
+    "language": "Hindi",
+    "multikey1": {
       "9206064ad8c9576d290ff2a7aae70b92": "840e26bca9696f6afc2dd21b54072bb9",
       "b36a06969623c2079f1b2ab5a9d1c7c5": "f2ac8463bf3ce3090632352c26a8057c",
       "dc7a410ba231bb588bdc474288669d19": "b1dd02e33b6b83e04df4b72eaabd16f6",
       "08638117638b55649c6befa7f5cb34f6": "58ddb6bbdf8d8b1e2aac2b5312e99086",
       "111e6908b965566e97139efddf7ef459": "c87903abbc052e1f21e51ebd928d9cb1",
       "17c4a71ccf934a616c91dd002dce09f4": "b6af28ce54a2a3e26856cf2b06cccdb1"
-    },
-    "language": "Hindi"
+    }
   },
   {
     "name": "Sony Ten 3 Hindi",
@@ -19209,14 +19661,18 @@
     "key": "467cf6d740b7212fcfc648644fb79943",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Six_HD.png",
     "multikey": {
+      "eda78fae44b85f68b6891aaf825c6a48": "2952c06dc7605e93b17eb8c2d71e8268",
+      "77e57a4b0c1458e994fe3b1cdfb128fe": "e470f52bd71f8977dfe2f26ee5fea39d"
+    },
+    "language": "English",
+    "multikey1": {
       "654c9e21b9dbe0ccfb6216779aadf143": "2b2a8f6726f6520a0291d4c1218df45a",
       "9691105db953d0bf43bd45a60daacdaa": "fb21cfe47dff9693cc8b351f1aa6bbe1",
       "42566c7287ce545d91234b03485cce8a": "bd251578248e2f8df050eb81b04d056a",
       "2b66229b90b9d2b66a0f91f62fc50bf4": "dad09f9b5867be2a179d58db854f4910",
       "8cb7b40cefe053ea91895e3194bb9912": "467cf6d740b7212fcfc648644fb79943",
       "5244667ee96e6039df792d7d7c598732": "9be10de1281728dbada5b3ac36a610b8"
-    },
-    "language": "English"
+    }
   },
   {
     "name": "Sony Ten 5",
