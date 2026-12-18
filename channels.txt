@@ -10889,12 +10889,12 @@
     "keyId": "549bd1347c255c15affa44e0607a9c05",
     "key": "1922fbb1ebad4a7ba0f3c77c67b34f89",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_Bangla.png",
-    "multikey": {
+    "multikey1": {
       "de3677479dc853b2a4be7e7513e7a024": "99d5c862e270c0a214f14b082c997d49",
       "211ee0d54f5d5708814a67e4c9cb04a2": "8688dc4a43b8c2b2438f09703809fcaf"
     },
     "language": "Bengali",
-    "multikey1": {
+    "multikey": {
       "549bd1347c255c15affa44e0607a9c05": "1922fbb1ebad4a7ba0f3c77c67b34f89"
     }
   },
