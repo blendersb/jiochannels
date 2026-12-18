@@ -19149,12 +19149,12 @@
     "keyId": "05dcf4433e055e2f960e8ac859afbec4",
     "key": "75a1ab16efc8145bea71a71f39c8eb04",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaSonar.png",
-    "multikey": {
+    "multikey1": {
       "17c3370f4e7d59928fbfeb5156fe08b6": "9cde0c2583ca11e3003cf35a3a261499",
       "e601c5abf6ca5627a656c0ead03f2beb": "2d2239de898c7419b0a9732a9f38746f"
     },
     "language": "Bengali",
-    "multikey1": {
+    "multikey": {
       "05dcf4433e055e2f960e8ac859afbec4": "75a1ab16efc8145bea71a71f39c8eb04"
     }
   },
