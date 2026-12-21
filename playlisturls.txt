@@ -8,7 +8,6 @@
 "https://jiotv10.blendersbd.workers.dev",
 "https://jiotv11.blendersbd.workers.dev",
 "https://jiotv12.blendersbd.workers.dev",
-"https://jiotv13.blendersbd.workers.dev",
 "https://jiotv-jitendra.blendersbd.workers.dev",
 "https://jiobkl.ytzinadabaad.workers.dev",
 "https://hjh-545.pages.dev/",
