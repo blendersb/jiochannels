@@ -649,7 +649,8 @@
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Jalsha_HD.png",
     "multikey": {
       "f35da90716c25039be2b7d83a944db9a": "9f1ba18d1f4bc0aba1e0112f34790fb4",
-      "26a8d25dcec95257b6bd6023d6c93939": "db29afe102744ba30c75bdaa683be8e6"
+      "26a8d25dcec95257b6bd6023d6c93939": "db29afe102744ba30c75bdaa683be8e6", "c380a03b71ed5a4d98298cd11e143ba4": "cc37b021133c3b9e2d4d6391edc4bff5",
+      "e109173bd0695526a3c1c97aeb4d5449": "9642f7c04a74e93fa85b10ce9fd1c50c"
     },
     "language": "Bengali",
     "multikey1": {
