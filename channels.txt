@@ -20277,7 +20277,7 @@
       "75e2c4cc7767586482d95d42f9d70534": "17080ad8411e0f9ca7479bacaa20d1b0",
       "1697fe96911557ce8507a1db9dd5f20b": "68465a14acc7cea03437f5a2938a2654"
     },
-    "language": "Bengali",
+    "language": "Bengali"
   },
   {
     "name": "Asianet",
