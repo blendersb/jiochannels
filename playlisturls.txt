@@ -8,6 +8,7 @@
 "https://jiotv10.blendersbd.workers.dev",
 "https://jiotv11.blendersbd.workers.dev",
 "https://jiotv12.blendersbd.workers.dev",
+"https://raw.githubusercontent.com/blendersb/tv/refs/heads/main/resolved-playlist.m3u",
 "https://jiotv13.blendersbd.workers.dev",
 "https://jiotv-jitendra.blendersbd.workers.dev",
 "https://jiobkl.ytzinadabaad.workers.dev",
