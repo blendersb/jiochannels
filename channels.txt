@@ -4824,7 +4824,8 @@
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bengali_HD.png",
     "multikey": {
       "fd5a2100cf195683acd10fe2af75cd18": "00dffc5a113b70add8a38ad40b320a47",
-      "9d170b3a940e522b8badb135a25715ab": "bd1003f714d8fa7e164a12d30bc45617"
+      "9d170b3a940e522b8badb135a25715ab": "bd1003f714d8fa7e164a12d30bc45617","ac6f604b07745043a69af0012e6d67be": "8b82e1c99328f11af4e9a79de8fbd2fc",
+      "1e7c2af1f8e05ff1bb32194468b16c3e": "811880ca5d9a192c2f27ba717bc2f8b9"
     },
     "language": "Bengali",
     "multikey1": {
